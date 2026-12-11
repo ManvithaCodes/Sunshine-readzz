@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<title>Login</title>
+	<link href="https://fonts.googleapis.com/css?family=Open+Sans" rel="stylesheet">
+	<link rel="stylesheet" href="loginstyle.css">
+	<script src="login.js"></script>
+</head>
+
+<body>
+	<!-- partial:index.partial.html -->
+	<div class="box-form">
+		<div class="left">
+			<div class="overlay">
+				<h2>Welcome</h2>
+				<h2>to Sunshine Readzzz</h2>
+			</div>
+		</div>
+		<form>
+			<div class="right">
+				<h5 class="loginlabel">Login</h5>
+				<div class="inputs">
+					<input type="text" id="username" placeholder="Username">
+					<br>
+					<input type="password" id="password" placeholder="Password">
+				</div>
+				<div id="IncorrectPassword"></div>
+				<br><br>
+				<div class="remember-me--forget-password">
+					<input id="remembermecheck" name="remembermecheck" value="remembercheck" type="checkbox" />
+					&nbsp;Remember me
+				</div>
+				<div class="remember-me--forget-password">
+					<p>Forgot Password?</p>
+
+				</div>
+				<p>Don't have an account?<a href="regpage.html"> Creat Your Account</a> it takes less than a minute</p>
+				<br>
+				<!-- <button onclick="login()">Login</button> -->
+				<input type="button" id= "button" onclick="login()" value="Login">
+			</div>
+		</form>
+
+	</div>
+	<!-- partial -->
+
+</body>
+
+</html>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+}
+
+html {
+  box-sizing: border-box;
+}
+
+*, *:before, *:after {
+  box-sizing: inherit;
+}
+
+.column {
+  float: left;
+  width: 33.3%;
+  margin-bottom: 16px;
+  padding: 0 8px;
+}
+
+.card {
+  box-shadow: 0 4px 8px 0 rgba(15, 129, 216, 0.349);
+  margin: 8px;
+}
+
+.about-section {
+  padding: 50px;
+  text-align: center;
+  background-color: #2085c8;
+  color: white;
+}
+
+.container {
+  padding: 0 16px;
+}
+
+.container::after, .row::after {
+  content: "";
+  clear: both;
+  display: table;
+}
+
+.title {
+  color: grey;
+}
+
+.button {
+  border: none;
+  outline: 0;
+  display: inline-block;
+  padding: 8px;
+  color: white;
+  background-color: #000;
+  text-align: center;
+  cursor: pointer;
+  width: 100%;
+}
+
+.button:hover {
+  background-color: #555;
+}
+
+@media screen and (max-width: 650px) {
+  .column {
+    width: 100%;
+    display: block;
+  }
+}
+</style>
+</head>
+<body>
+
+<div class="about-section">
+  <h1>About Us</h1>
+  <p>Welcome to our book store!<p>
+  </p>We are passionate about books and committed to providing our cutomers with the best reading experince.</p>
+  <p>Our store offers a wide selection of books,including bestsellers,classics and new releses.</p>
+</div>
+
+<h2 style="text-align:center">Our Team</h2>
+<div class="row">
+  <div class="column">
+    <div class="card">
+     
+      <div class="container">
+        <h2>Blakeley Rene Churcho</h2>
+        <p class="title">Technical Support</p>
+        <p>Carlos@gmail.com</p>
+       
+      </div>
+    </div>
+  </div>
+
+  <div class="column">
+    <div class="card">
+     
+      <div class="container">
+        <h2>Hannah Owen</h2>
+        <p class="title">Customer Service Representative </p>
+        <p>Eric@gmail.com</p>
+     
+     
+      </div>
+    </div>
+  </div>
+  
+  <div class="column">
+    <div class="card">
+      <div class="container">
+        <h2>Delilah Pruitt</h2>
+        <p class="title">Sales Representative </p>
+        <p>Taylor@gmail.com</p>
+       
+      </div>
+    </div>
+  </div>
+</div>
+<div class="column">
+    <div class="card">
+     
+      <div class="container">
+        <h2>Charles Wilson</h2>
+        <p class="title">Finance Manager </p>
+        <p>Charles@gmail.com</p>
+     
+     
+      </div>
+    </div>
+  </div>
+  <div class="column">
+    <div class="card">
+     
+      <div class="container">
+        <h2>Brenda Gonz</h2>
+        <p class="title">Marketing Manager</p>
+        <p>Brenda@gamail.com</p>
+     
+     
+      </div>
+    </div>
+  </div>
+  <div class="column">
+    <div class="card">
+     
+      <div class="container">
+        <h2>Justin Matthews</h2>
+        <p class="title">Inventeroy  Manager</p>
+        <p>Justin@gmail.com</p>
+     
+     
+      </div>
+    </div>
+  </div>
+  <button id="chatbutton" onclick="toggleChat()">Help Chat</button>
+  <div id="chatbox">
+    <h2>Chat Box</h2>
+    <p>Chat messages will appear here.</p>
+    <form>
+      <input type="text" placeholder="Type your message here...">
+      <button type="submit">Send</button>
+    </form>
+  </div>
+
+  <script>
+    function toggleChat() {
+      var chatbox = document.getElementById("chatbox");
+      chatbox.style.display = chatbox.style.display === "none" ? "block" : "none";
+    }
+  </script>
+
+</body>
+</html>
